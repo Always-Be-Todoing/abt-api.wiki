@@ -1,5 +1,3 @@
-# Initial API Contract Proposal
-
 This is a work in progress. The goal of this document is to define version 1.0, the [MVP](https://en.wikipedia.org/wiki/Minimum_viable_product), of the API contract. Below are just some thoughts for the json structure of different endpoints.
 
 ## /todo GET JSON Structure
