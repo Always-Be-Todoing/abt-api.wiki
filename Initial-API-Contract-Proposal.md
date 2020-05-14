@@ -2,7 +2,7 @@ This is a work in progress. The goal of this document is to define version 1.0, 
 
 ## /todo GET JSON Structure
 
-At the most basic level, the todo list is returned on the GET. Each todo has a `todoTitle`, `todoComplete`, and `guid` value.
+At the most basic level, the todo list is returned on the GET. Each todo has a `guid`, `todoTitle`, and `todoComplete` value.
 
 ```json
 {
